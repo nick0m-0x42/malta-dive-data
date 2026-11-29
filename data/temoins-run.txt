@@ -1,20 +1,7 @@
-ECHEC 2026-11-29T14:00Z · 12 probleme(s)
-fenetre : 2026-11-29T00:00 -> 2026-12-06T15:00, 184 heures (dont 15 deja ecoulees)
-houle CMEMS : 90 points, 16560 valeurs
-courant CMEMS : 90 points, 9810 valeurs, 109 heures couvertes sur 184
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 0 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 80 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 160 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 240 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 320 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 400 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 480 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent italia_meteo_arpae_icon_2i : lot 560 en echec (<HTTPError 429: 'Too Many Requests'>)
-vent italia_meteo_arpae_icon_2i : 0 points, 0 heures couvertes, 0 valeurs
-PROBLEME vent ecmwf_ifs : lot 0 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent ecmwf_ifs : lot 80 en echec (<HTTPError 429: 'Too Many Requests'>)
-PROBLEME vent ecmwf_ifs : lot 160 en echec (<HTTPError 429: 'Too Many Requests'>)
-vent ecmwf_ifs : 0 points, 0 heures couvertes, 0 valeurs
-PROBLEME vent IFS vide
-ALERTE vent ICON-2I vide : IFS seul
-ecrit temoins.json : 302869 octets
+OK 2026-11-29T17:00Z · 0 probleme(s)
+fenetre : 2026-11-29T00:00 -> 2026-12-06T18:00, 187 heures (dont 18 deja ecoulees)
+houle CMEMS : 90 points, 16830 valeurs
+courant CMEMS : 90 points, 9810 valeurs, 109 heures couvertes sur 187
+vent italia_meteo_arpae_icon_2i : 419 points, 86 heures couvertes, 36034 valeurs
+vent ecmwf_ifs : 34 points, 187 heures couvertes, 6358 valeurs
+ecrit temoins.json : 1035890 octets
