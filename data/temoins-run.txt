@@ -5,4 +5,4 @@ courant CMEMS : 90 points, 9810 valeurs, 109 heures couvertes sur 177
 vent italia_meteo_arpae_icon_2i : 419 points, 74 heures couvertes, 31006 valeurs
 PROBLEME vent ecmwf_ifs : lot 0 en echec (<HTTPError 429: 'Too Many Requests'>)
 vent ecmwf_ifs : 21 points, 177 heures couvertes, 3717 valeurs
-ecrit temoins.json : 973790 octets
+ecrit temoins.json : 973744 octets
