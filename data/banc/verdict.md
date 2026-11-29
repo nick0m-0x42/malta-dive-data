@@ -55,7 +55,7 @@ Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 | copernicus_houle | J+3 | 64 | 0.33 m | -0.23 |
 | copernicus_houle | J+6 | 64 | 0.48 m | -0.32 |
 | ecmwf_wam025 | J+1 | 64 | 0.25 m | -0.22 |
-| ecmwf_wam025 | J+3 | 64 | 0.27 m | -0.23 |
+| ecmwf_wam025 | J+3 | 64 | 0.27 m | -0.22 |
 | ecmwf_wam025 | J+6 | 64 | 0.44 m | -0.26 |
 | meteofrance_wave | J+1 | 64 | 0.25 m | -0.20 |
 | meteofrance_wave | J+3 | 64 | 0.28 m | -0.20 |
@@ -65,17 +65,17 @@ Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 | ncep_gfswave016 | J+6 | 64 | 0.60 m | -0.53 |
 
 ## Courant
-Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 6412 heures observees dont **2055** au-dessus du seuil.
+Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 6418 heures observees dont **2058** au-dessus du seuil.
 **Verdict : meteofrance_currents** (28 jours et 30 h atteints).
 
 | modele | echeance | heures | MAE | biais | nord | est | sud |
 |---|---|---|---|---|---|---|---|
-| copernicus_courant | J+1 | 1977 | 0.44 m/s | -0.44 | 0.37 | 0.59 | 0.26 |
-| copernicus_courant | J+3 | 1909 | 0.45 m/s | -0.45 | 0.37 | 0.61 | 0.27 |
-| copernicus_courant | J+6 | 1800 | 0.44 m/s | -0.44 | 0.36 | 0.61 | 0.27 |
-| meteofrance_currents | J+1 | 1977 | 0.41 m/s | -0.41 | 0.33 | 0.55 | 0.26 |
-| meteofrance_currents | J+3 | 1909 | 0.42 m/s | -0.42 | 0.33 | 0.57 | 0.27 |
-| meteofrance_currents | J+6 | 1778 | 0.42 m/s | -0.42 | 0.32 | 0.58 | 0.29 |
+| copernicus_courant | J+1 | 1980 | 0.44 m/s | -0.44 | 0.37 | 0.59 | 0.27 |
+| copernicus_courant | J+3 | 1912 | 0.45 m/s | -0.45 | 0.37 | 0.61 | 0.27 |
+| copernicus_courant | J+6 | 1803 | 0.44 m/s | -0.44 | 0.36 | 0.61 | 0.27 |
+| meteofrance_currents | J+1 | 1980 | 0.41 m/s | -0.41 | 0.33 | 0.55 | 0.26 |
+| meteofrance_currents | J+3 | 1912 | 0.42 m/s | -0.42 | 0.33 | 0.57 | 0.27 |
+| meteofrance_currents | J+6 | 1781 | 0.42 m/s | -0.42 | 0.32 | 0.58 | 0.29 |
 
 ## Lecture
 Le verdict designe un modele par variable pour tout l'archipel ; les colonnes nord, est, sud
