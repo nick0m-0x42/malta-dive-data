@@ -423,8 +423,8 @@
     "verdict": "ecmwf_wam025"
    },
    "controle_altimetrie": {
-    "heures": 68,
-    "heures_qualifiantes": 64,
+    "heures": 72,
+    "heures_qualifiantes": 68,
     "meilleur": "ecmwf_wam025",
     "concordance": true
    }
