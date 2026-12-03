@@ -1,15 +1,15 @@
 # Etat du banc de fiabilite
 
-Genere le 2026-12-02 par scripts/banc_hebdo.py. Chiffres lus dans data/banc/, jamais supposes.
+Genere le 2026-12-03 par scripts/banc_hebdo.py. Chiffres lus dans data/banc/, jamais supposes.
 
-Premier jour archive : **2026-09-17**. Jours ecoules depuis : **77**.
+Premier jour archive : **2026-09-17**. Jours ecoules depuis : **78**.
 
 | source | jours | dernier | manquants depuis le debut |
 |---|---|---|---|
-| previsions (GFS, IFS, ICON-EU, ICON-2I, WAM, Meteo-France, GFS Wave, courants) | 77 | 2026-12-02 | aucun |
-| previsions Copernicus MEDSEA (houle, courant) | 77 | 2026-12-02 | aucun |
-| observations METAR Luqa (LMML) | 77 | 2026-12-02 | aucun |
-| observations courants CALYPSO | 77 | 2026-12-02 | aucun |
+| previsions (GFS, IFS, ICON-EU, ICON-2I, WAM, Meteo-France, GFS Wave, courants) | 78 | 2026-12-03 | aucun |
+| previsions Copernicus MEDSEA (houle, courant) | 78 | 2026-12-03 | aucun |
+| observations METAR Luqa (LMML) | 78 | 2026-12-03 | aucun |
+| observations courants CALYPSO | 77 | 2026-12-02 | 1 : 2026-12-03 |
 | observations vagues CALYPSO | 0 | — | jamais archive |
 
 ## Regle d'arret
@@ -21,7 +21,7 @@ a chaque echeance J+1, J+3, J+6. Sinon on prolonge.
 
 ## Dernier run
 ```
-OK 2026-12-02T02:40Z · 0 probleme(s) · 1 manque(s) amont · derniere etape : fin
+ECHEC 2026-12-03T05:34Z · 1 probleme(s) · 1 manque(s) amont · derniere etape : fin
 prevision gfs_seamless                 4536/4536 valeurs non vides
 prevision ecmwf_ifs                    4536/4536 valeurs non vides
 prevision icon_eu                      3105/4536 valeurs non vides
@@ -30,35 +30,35 @@ prevision ecmwf_wam025                 4536/4536 valeurs non vides
 prevision meteofrance_wave             4536/4536 valeurs non vides
 prevision ncep_gfswave016              4536/4536 valeurs non vides
 prevision meteofrance_currents         3024/3024 valeurs non vides
--- etape previsions terminee a 11 s
+-- etape previsions terminee a 13 s
 observation LMML : HTTP 200, 95 lignes
--- etape LMML terminee a 12 s
-jeux CALYPSO sur ERDDAP : EUHFR_NRTcurrent_HFR-CALYPSO-BARK_v3, EUHFR_NRTcurrent_HFR-CALYPSO-CENC_v3, EUHFR_NRTcurrent_HFR-CALYPSO-LAPS_v3, EUHFR_NRTcurrent_HFR-CALYPSO-LICA_v3, EUHFR_NRTcurrent_HFR-CALYPSO-MRAG_v3, EUHFR_NRTcurrent_HFR-CALYPSO-POZZ_v3, EUHFR_NRTcurrent_HFR-CALYPSO-SOPU_v3, EUHFR_NRTcurrent_HFR-CALYPSO-Total_v3
--- etape recherche CALYPSO terminee a 13 s
-observation CALYPSO courant : 13824 lignes, 48 heures, 3424 lignes renseignees
--- etape CALYPSO courant terminee a 15 s
+-- etape LMML terminee a 13 s
+jeux CALYPSO sur ERDDAP : aucun (HTTP 404)
+-- etape recherche CALYPSO terminee a 16 s
+PROBLEME CALYPSO courant : HTTP 404 b'Error {\n    code=404;\n    message="Not Found: Currently unknown datasetID=EUHFR_NRTcurrent_HFR-CALYPSO-Total_v3";\n}\n'
+-- etape CALYPSO courant terminee a 18 s
 candidats vagues CALYPSO : aucun
 MANQUE aucun jeu de vagues CALYPSO ouvert sur ERDDAP : arbitre de houle cherche chez Copernicus (banc_cmems.py)
--- etape fin terminee a 15 s
+-- etape fin terminee a 18 s
 ```
 
 ## Dernier run Copernicus
 ```
-OK 2026-12-02T02:00Z
+OK 2026-12-03T05:00Z
 ```
 
 ## Arbitre de houle
 ```
-Recherche d'un arbitre de houle, 2026-12-02 02:00 UTC
+Recherche d'un arbitre de houle, 2026-12-03 05:00 UTC
 Contexte : aucun jeu de vagues CALYPSO ouvert sur l'ERDDAP EuroGOOS (17/09).
 inventaire du catalogue saute : rapport vieux de 0.0 jour(s), refait a 7 jours
-  al   cmems_obs-wave_glo_phy-swh_nrt_al-l3_PT1S : 153 ligne(s)
+  al   cmems_obs-wave_glo_phy-swh_nrt_al-l3_PT1S : 120 ligne(s)
   c2   cmems_obs-wave_glo_phy-swh_nrt_c2-l3_PT1S : 0 ligne(s)
   cfo  cmems_obs-wave_glo_phy-swh_nrt_cfo-l3_PT1S : 126 ligne(s)
-  h2b  cmems_obs-wave_glo_phy-swh_nrt_h2b-l3_PT1S : 0 ligne(s)
-  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-25 02:00:00+00:00, 2026-12-02 02:00:00+00:00] for 
-  j3   cmems_obs-wave_glo_phy-swh_nrt_j3-l3_PT1S : 0 ligne(s)
+  h2b  cmems_obs-wave_glo_phy-swh_nrt_h2b-l3_PT1S : 63 ligne(s)
+  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-26 05:00:00+00:00, 2026-12-03 05:00:00+00:00] for 
+  j3   cmems_obs-wave_glo_phy-swh_nrt_j3-l3_PT1S : 87 ligne(s)
   s3a  cmems_obs-wave_glo_phy-swh_nrt_s3a-l3_PT1S : 0 ligne(s)
-  s3b  cmems_obs-wave_glo_phy-swh_nrt_s3b-l3_PT1S : 0 ligne(s)
+  s3b  cmems_obs-wave_glo_phy-swh_nrt_s3b-l3_PT1S : 138 ligne(s)
   s6a  cmems_obs-wave_glo_phy-swh_nrt_s6a-l3_PT1S : 96 ligne(s)
 ```

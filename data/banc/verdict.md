@@ -1,68 +1,68 @@
 # Verdict du banc de fiabilite
 
-Genere le 2026-12-02 par scripts/banc_verdict.py. Chiffres lus dans data/banc/, jamais supposes.
+Genere le 2026-12-03 par scripts/banc_verdict.py. Chiffres lus dans data/banc/, jamais supposes.
 
-Archive depuis le **2026-09-17** : **77** jour(s) d'emissions. 28 jours le **2026-10-14**, borne des 45 jours le **2026-10-31**.
+Archive depuis le **2026-09-17** : **78** jour(s) d'emissions. 28 jours le **2026-10-14**, borne des 45 jours le **2026-10-31**.
 Seuils « ca compte » : vent > 25 km/h, houle > 0.5 m (et 0.8 m publie a cote), courant > 0.25 m/s.
 Echeances : J+1, J+3, J+6. Il faut 30 h qualifiantes par echeance.
 
 ## Vent
-Arbitre : LMML (METAR), 1833 heures observees dont **215** au-dessus du seuil.
+Arbitre : LMML (METAR), 1857 heures observees dont **216** au-dessus du seuil.
 **Verdict : gfs_seamless** (28 jours et 30 h atteints).
 
 | modele | echeance | heures | MAE | biais | nord | est | sud |
 |---|---|---|---|---|---|---|---|
-| ecmwf_ifs | J+1 | 215 | 5.39 km/h | -3.91 | — | 5.39 | — |
-| ecmwf_ifs | J+3 | 214 | 6.50 km/h | -6.11 | — | 6.50 | — |
-| ecmwf_ifs | J+6 | 214 | 11.40 km/h | -11.05 | — | 11.40 | — |
-| gfs_seamless | J+1 | 215 | 4.98 km/h | +2.59 | — | 4.98 | — |
-| gfs_seamless | J+3 | 214 | 5.54 km/h | +1.32 | — | 5.54 | — |
-| gfs_seamless | J+6 | 214 | 9.86 km/h | -8.16 | — | 9.86 | — |
-| icon_eu | J+1 | 215 | 11.04 km/h | -11.04 | — | 11.04 | — |
-| icon_eu | J+3 | 214 | 12.48 km/h | -12.48 | — | 12.48 | — |
+| ecmwf_ifs | J+1 | 216 | 5.40 km/h | -3.93 | — | 5.40 | — |
+| ecmwf_ifs | J+3 | 215 | 6.49 km/h | -6.10 | — | 6.49 | — |
+| ecmwf_ifs | J+6 | 215 | 11.41 km/h | -11.06 | — | 11.41 | — |
+| gfs_seamless | J+1 | 216 | 4.98 km/h | +2.60 | — | 4.98 | — |
+| gfs_seamless | J+3 | 215 | 5.52 km/h | +1.32 | — | 5.52 | — |
+| gfs_seamless | J+6 | 215 | 9.82 km/h | -8.13 | — | 9.82 | — |
+| icon_eu | J+1 | 216 | 11.05 km/h | -11.04 | — | 11.05 | — |
+| icon_eu | J+3 | 215 | 12.47 km/h | -12.47 | — | 12.47 | — |
 | icon_eu | J+6 | 0 | — | — | — | — | — |
-| italia_meteo_arpae_icon_2i | J+1 | 215 | 11.56 km/h | -11.56 | — | 11.56 | — |
-| italia_meteo_arpae_icon_2i | J+3 | 21 | 12.87 km/h | -12.87 | — | 12.87 | — |
+| italia_meteo_arpae_icon_2i | J+1 | 216 | 11.55 km/h | -11.55 | — | 11.55 | — |
+| italia_meteo_arpae_icon_2i | J+3 | 22 | 12.75 km/h | -12.75 | — | 12.75 | — |
 | italia_meteo_arpae_icon_2i | J+6 | 0 | — | — | — | — | — |
 
 ## Houle
-Arbitre : analyse Copernicus MEDSEA cmems_mod_med_wav_anfc_4.2km_PT1H-i, jours passes, aux 8 points (assimile l'altimetrie, vents ECMWF : independance partielle ; copernicus_houle score pour information, non designable), 14400 heures observees dont **9569** au-dessus du seuil.
+Arbitre : analyse Copernicus MEDSEA cmems_mod_med_wav_anfc_4.2km_PT1H-i, jours passes, aux 8 points (assimile l'altimetrie, vents ECMWF : independance partielle ; copernicus_houle score pour information, non designable), 14592 heures observees dont **9737** au-dessus du seuil.
 **Verdict : ecmwf_wam025** (28 jours et 30 h atteints).
 
 | modele | echeance | heures | MAE | biais | nord | est | sud |
 |---|---|---|---|---|---|---|---|
-| copernicus_houle | J+1 | 9438 | 0.11 m | -0.00 | 0.12 | 0.11 | 0.11 |
-| copernicus_houle | J+3 | 9420 | 0.17 m | -0.06 | 0.17 | 0.16 | 0.17 |
-| copernicus_houle | J+6 | 9373 | 0.40 m | -0.17 | 0.39 | 0.35 | 0.44 |
-| ecmwf_wam025 | J+1 | 9438 | 0.19 m | +0.00 | 0.22 | 0.19 | 0.15 |
-| ecmwf_wam025 | J+3 | 9420 | 0.22 m | -0.05 | 0.24 | 0.21 | 0.20 |
-| ecmwf_wam025 | J+6 | 9373 | 0.39 m | -0.15 | 0.41 | 0.35 | 0.40 |
-| meteofrance_wave | J+1 | 9438 | 0.20 m | -0.04 | 0.21 | 0.21 | 0.17 |
-| meteofrance_wave | J+3 | 9420 | 0.24 m | -0.08 | 0.24 | 0.25 | 0.22 |
-| meteofrance_wave | J+6 | 9373 | 0.41 m | -0.17 | 0.42 | 0.37 | 0.43 |
-| ncep_gfswave016 | J+1 | 9438 | 0.22 m | -0.06 | 0.21 | 0.23 | 0.23 |
-| ncep_gfswave016 | J+3 | 9420 | 0.29 m | -0.12 | 0.29 | 0.29 | 0.29 |
-| ncep_gfswave016 | J+6 | 9373 | 0.46 m | -0.26 | 0.46 | 0.43 | 0.48 |
+| copernicus_houle | J+1 | 9606 | 0.11 m | +0.00 | 0.12 | 0.11 | 0.11 |
+| copernicus_houle | J+3 | 9588 | 0.17 m | -0.06 | 0.17 | 0.16 | 0.17 |
+| copernicus_houle | J+6 | 9541 | 0.40 m | -0.16 | 0.39 | 0.35 | 0.44 |
+| ecmwf_wam025 | J+1 | 9606 | 0.19 m | +0.00 | 0.22 | 0.19 | 0.16 |
+| ecmwf_wam025 | J+3 | 9588 | 0.22 m | -0.05 | 0.24 | 0.21 | 0.20 |
+| ecmwf_wam025 | J+6 | 9541 | 0.39 m | -0.15 | 0.41 | 0.35 | 0.41 |
+| meteofrance_wave | J+1 | 9606 | 0.20 m | -0.04 | 0.21 | 0.21 | 0.17 |
+| meteofrance_wave | J+3 | 9588 | 0.24 m | -0.08 | 0.25 | 0.25 | 0.22 |
+| meteofrance_wave | J+6 | 9541 | 0.41 m | -0.17 | 0.42 | 0.37 | 0.43 |
+| ncep_gfswave016 | J+1 | 9606 | 0.22 m | -0.06 | 0.21 | 0.22 | 0.23 |
+| ncep_gfswave016 | J+3 | 9588 | 0.29 m | -0.13 | 0.29 | 0.29 | 0.30 |
+| ncep_gfswave016 | J+6 | 9541 | 0.46 m | -0.25 | 0.46 | 0.43 | 0.47 |
 
 Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 
 ### Controle independant : altimetrie satellite (< 25 km d'un point)
-75 heure(s) observee(s) dont 70 au-dessus du seuil ; colonnes lues : VAVH. Meilleur ecmwf_wam025 ; concordance avec le verdict : OUI.
+83 heure(s) observee(s) dont 78 au-dessus du seuil ; colonnes lues : VAVH. Meilleur ecmwf_wam025 ; concordance avec le verdict : OUI.
 
 | modele | echeance | heures | MAE | biais |
 |---|---|---|---|---|
-| copernicus_houle | J+1 | 70 | 0.30 m | -0.21 |
-| copernicus_houle | J+3 | 70 | 0.32 m | -0.22 |
-| copernicus_houle | J+6 | 70 | 0.47 m | -0.30 |
-| ecmwf_wam025 | J+1 | 70 | 0.25 m | -0.21 |
-| ecmwf_wam025 | J+3 | 70 | 0.26 m | -0.22 |
-| ecmwf_wam025 | J+6 | 70 | 0.42 m | -0.25 |
-| meteofrance_wave | J+1 | 70 | 0.25 m | -0.20 |
-| meteofrance_wave | J+3 | 70 | 0.28 m | -0.20 |
-| meteofrance_wave | J+6 | 70 | 0.47 m | -0.23 |
-| ncep_gfswave016 | J+1 | 70 | 0.34 m | -0.28 |
-| ncep_gfswave016 | J+3 | 70 | 0.40 m | -0.27 |
-| ncep_gfswave016 | J+6 | 70 | 0.59 m | -0.49 |
+| copernicus_houle | J+1 | 78 | 0.29 m | -0.20 |
+| copernicus_houle | J+3 | 78 | 0.31 m | -0.21 |
+| copernicus_houle | J+6 | 78 | 0.46 m | -0.31 |
+| ecmwf_wam025 | J+1 | 78 | 0.24 m | -0.19 |
+| ecmwf_wam025 | J+3 | 78 | 0.26 m | -0.20 |
+| ecmwf_wam025 | J+6 | 78 | 0.41 m | -0.24 |
+| meteofrance_wave | J+1 | 78 | 0.24 m | -0.18 |
+| meteofrance_wave | J+3 | 78 | 0.28 m | -0.20 |
+| meteofrance_wave | J+6 | 78 | 0.46 m | -0.24 |
+| ncep_gfswave016 | J+1 | 78 | 0.33 m | -0.28 |
+| ncep_gfswave016 | J+3 | 78 | 0.41 m | -0.29 |
+| ncep_gfswave016 | J+6 | 78 | 0.59 m | -0.46 |
 
 ## Courant
 Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 6557 heures observees dont **2081** au-dessus du seuil.
