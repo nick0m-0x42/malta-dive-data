@@ -21,43 +21,43 @@ a chaque echeance J+1, J+3, J+6. Sinon on prolonge.
 
 ## Dernier run
 ```
-ECHEC 2026-12-03T07:59Z · 1 probleme(s) · 1 manque(s) amont · derniere etape : fin
+ECHEC 2026-12-03T11:23Z · 1 probleme(s) · 1 manque(s) amont · derniere etape : fin
 prevision gfs_seamless                 4536/4536 valeurs non vides
 prevision ecmwf_ifs                    4536/4536 valeurs non vides
-prevision icon_eu                      3267/4536 valeurs non vides
+prevision icon_eu                      3429/4536 valeurs non vides
 prevision italia_meteo_arpae_icon_2i   1971/4536 valeurs non vides
 prevision ecmwf_wam025                 4536/4536 valeurs non vides
 prevision meteofrance_wave             4536/4536 valeurs non vides
 prevision ncep_gfswave016              4536/4536 valeurs non vides
 prevision meteofrance_currents         3024/3024 valeurs non vides
--- etape previsions terminee a 12 s
+-- etape previsions terminee a 11 s
 observation LMML : HTTP 200, 95 lignes
--- etape LMML terminee a 12 s
-jeux CALYPSO sur ERDDAP : aucun (HTTP 404)
--- etape recherche CALYPSO terminee a 15 s
-PROBLEME CALYPSO courant : HTTP 404 b'Error {\n    code=404;\n    message="Not Found: Currently unknown datasetID=EUHFR_NRTcurrent_HFR-CALYPSO-Total_v3";\n}\n'
--- etape CALYPSO courant terminee a 18 s
+-- etape LMML terminee a 11 s
+jeux CALYPSO sur ERDDAP : aucun (HTTP 0)
+-- etape recherche CALYPSO terminee a 137 s
+PROBLEME CALYPSO courant : HTTP 0 b"URLError(TimeoutError('timed out'))"
+-- etape CALYPSO courant terminee a 384 s
 candidats vagues CALYPSO : aucun
 MANQUE aucun jeu de vagues CALYPSO ouvert sur ERDDAP : arbitre de houle cherche chez Copernicus (banc_cmems.py)
--- etape fin terminee a 18 s
+-- etape fin terminee a 384 s
 ```
 
 ## Dernier run Copernicus
 ```
-OK 2026-12-03T07:00Z
+OK 2026-12-03T11:00Z
 ```
 
 ## Arbitre de houle
 ```
-Recherche d'un arbitre de houle, 2026-12-03 07:00 UTC
+Recherche d'un arbitre de houle, 2026-12-03 11:00 UTC
 Contexte : aucun jeu de vagues CALYPSO ouvert sur l'ERDDAP EuroGOOS (17/09).
 inventaire du catalogue saute : rapport vieux de 0.0 jour(s), refait a 7 jours
   al   cmems_obs-wave_glo_phy-swh_nrt_al-l3_PT1S : 120 ligne(s)
   c2   cmems_obs-wave_glo_phy-swh_nrt_c2-l3_PT1S : 0 ligne(s)
   cfo  cmems_obs-wave_glo_phy-swh_nrt_cfo-l3_PT1S : 126 ligne(s)
   h2b  cmems_obs-wave_glo_phy-swh_nrt_h2b-l3_PT1S : 63 ligne(s)
-  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-26 07:00:00+00:00, 2026-12-03 07:00:00+00:00] for 
-  j3   cmems_obs-wave_glo_phy-swh_nrt_j3-l3_PT1S : 87 ligne(s)
+  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-26 11:00:00+00:00, 2026-12-03 11:00:00+00:00] for 
+  j3   cmems_obs-wave_glo_phy-swh_nrt_j3-l3_PT1S : 147 ligne(s)
   s3a  cmems_obs-wave_glo_phy-swh_nrt_s3a-l3_PT1S : 0 ligne(s)
   s3b  cmems_obs-wave_glo_phy-swh_nrt_s3b-l3_PT1S : 138 ligne(s)
   s6a  cmems_obs-wave_glo_phy-swh_nrt_s6a-l3_PT1S : 96 ligne(s)
