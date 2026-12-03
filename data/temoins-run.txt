@@ -1,8 +1,8 @@
-ECHEC 2026-12-02T14:00Z · 1 probleme(s)
-fenetre : 2026-12-02T00:00 -> 2026-12-09T15:00, 184 heures (dont 15 deja ecoulees)
-houle CMEMS : 90 points, 16560 valeurs
-courant CMEMS : 90 points, 16560 valeurs, 184 heures couvertes sur 184
-vent italia_meteo_arpae_icon_2i : 419 points, 86 heures couvertes, 36034 valeurs
+ECHEC 2026-12-03T01:00Z · 1 probleme(s)
+fenetre : 2026-12-03T00:00 -> 2026-12-10T02:00, 171 heures (dont 2 deja ecoulees)
+houle CMEMS : 90 points, 15390 valeurs
+courant CMEMS : 90 points, 15390 valeurs, 171 heures couvertes sur 171
+vent italia_meteo_arpae_icon_2i : 419 points, 62 heures couvertes, 25978 valeurs
 PROBLEME vent ecmwf_ifs : lot 0 en echec (<HTTPError 429: 'Too Many Requests'>)
-vent ecmwf_ifs : 21 points, 184 heures couvertes, 3864 valeurs
-ecrit temoins.json : 980490 octets
+vent ecmwf_ifs : 21 points, 171 heures couvertes, 3591 valeurs
+ecrit temoins.json : 936825 octets
