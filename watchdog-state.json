@@ -1,0 +1,108 @@
+{
+ "banc": {
+  "bad_since": null,
+  "checked": "2026-12-05T14:43:24+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-05T07:25:44+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-05"
+ },
+ "instantane": {
+  "bad_since": "2026-12-05T14:43:24+00:00",
+  "checked": "2026-12-05T14:43:24+00:00",
+  "fp": "14f7482d10a06a4c",
+  "fp_since": "2026-12-05T07:53:28+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [
+   "age 6.9 h (periode 3 h, retard au-dela de 3.75 h, panne au-dela de 7.0 h)"
+  ],
+  "relaunches": [
+   "2026-12-04T21:02:41+00:00",
+   "2026-12-05T14:43:24+00:00"
+  ],
+  "signalled": null,
+  "state": "retard",
+  "ts": "2026-12-05T07:51:50+00:00"
+ },
+ "site": {
+  "bad_since": null,
+  "checked": "2026-12-05T14:43:24+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [],
+  "signalled": null,
+  "state": "ok",
+  "ts": null
+ },
+ "temoins": {
+  "bad_since": null,
+  "checked": "2026-12-05T14:43:24+00:00",
+  "fp": "753f001cd923f962",
+  "fp_since": "2026-12-05T08:10:34+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-04T14:56:31+00:00",
+   "2026-12-05T07:25:44+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-05T08:00:00+00:00"
+ },
+ "thermocline": {
+  "bad_since": null,
+  "checked": "2026-12-05T14:43:24+00:00",
+  "days": {
+   "g|2026-12-05": "ec4f8652b77ca8e4",
+   "g|2026-12-06": "a65e3c2f66efb6d3",
+   "g|2026-12-07": "37e5966c64d387bb",
+   "g|2026-12-08": "d54d5222b6864c65",
+   "g|2026-12-09": "684375e65b8f46ba",
+   "g|2026-12-10": "93723fd6bcbf7173",
+   "g|2026-12-11": "4d54d85cd551e3c8",
+   "m|2026-12-05": "167155b1b0976dab",
+   "m|2026-12-06": "a53671aaba50c0cc",
+   "m|2026-12-07": "60a7aa460d09ff2f",
+   "m|2026-12-08": "57ff42980aaa6df3",
+   "m|2026-12-09": "53dc36bbe45b5529",
+   "m|2026-12-10": "d8430162ec356d2f",
+   "m|2026-12-11": "be99a32e1cb6e1ce"
+  },
+  "days_prev": {
+   "g|2026-12-04": "0f24f20d8eeb5aff",
+   "g|2026-12-05": "d1197b15b101e67f",
+   "g|2026-12-06": "06c1e5c1f1d6f0d6",
+   "g|2026-12-07": "f51e4a7f9159aaa7",
+   "g|2026-12-08": "fd62f5669a6b8348",
+   "g|2026-12-09": "2bf3812f6a90629e",
+   "g|2026-12-10": "7a79f18b322d6242",
+   "m|2026-12-04": "922184165708d4cd",
+   "m|2026-12-05": "ca8e5dc22ca6c1c8",
+   "m|2026-12-06": "7f30dca9cd6c80be",
+   "m|2026-12-07": "2737f233ce3798ee",
+   "m|2026-12-08": "b8c54d84f8cfad5f",
+   "m|2026-12-09": "31f398bac5f8eaeb",
+   "m|2026-12-10": "eb72cdfd6912120c"
+  },
+  "fp": "5366094c646f194a",
+  "fp_since": "2026-12-05T07:53:28+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-05T07:25:44+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-05",
+  "ts_prev": "2026-12-04"
+ }
+}
