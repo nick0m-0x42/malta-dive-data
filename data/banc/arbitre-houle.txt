@@ -1,25 +1,24 @@
-Recherche d'un arbitre de houle, 2026-12-07 08:00 UTC
+Recherche d'un arbitre de houle, 2026-12-07 17:00 UTC
 Contexte : aucun jeu de vagues CALYPSO ouvert sur l'ERDDAP EuroGOOS (17/09).
 inventaire du catalogue saute : rapport vieux de 0.0 jour(s), refait a 7 jours
   al   cmems_obs-wave_glo_phy-swh_nrt_al-l3_PT1S : 57 ligne(s)
-  c2   cmems_obs-wave_glo_phy-swh_nrt_c2-l3_PT1S : 0 ligne(s)
+  c2   cmems_obs-wave_glo_phy-swh_nrt_c2-l3_PT1S : 78 ligne(s)
   cfo  cmems_obs-wave_glo_phy-swh_nrt_cfo-l3_PT1S : 0 ligne(s)
   h2b  cmems_obs-wave_glo_phy-swh_nrt_h2b-l3_PT1S : 66 ligne(s)
-  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-30 08:00:00+00:00, 2026-12-07 08:00:00+00:00] for 
+  h2c  cmems_obs-wave_glo_phy-swh_nrt_h2c-l3_PT1S : ECHEC CoordinatesOutOfDatasetBounds('Some of your subset selection [2026-11-30 17:00:00+00:00, 2026-12-07 17:00:00+00:00] for 
   j3   cmems_obs-wave_glo_phy-swh_nrt_j3-l3_PT1S : 159 ligne(s)
-  s3a  cmems_obs-wave_glo_phy-swh_nrt_s3a-l3_PT1S : 0 ligne(s)
+  s3a  cmems_obs-wave_glo_phy-swh_nrt_s3a-l3_PT1S : 63 ligne(s)
   s3b  cmems_obs-wave_glo_phy-swh_nrt_s3b-l3_PT1S : 72 ligne(s)
   s6a  cmems_obs-wave_glo_phy-swh_nrt_s6a-l3_PT1S : 0 ligne(s)
   swon cmems_obs-wave_glo_phy-swh_nrt_swon-l3_PT1S : 0 ligne(s)
   colonnes rendues : variable, platform_id, platform_type, time, longitude, latitude, depth, pressure, is_depth_from_producer, value, value_qc, institution, doi, product_doi, mission
   format long, variables : VAVH, VAVH_UNFILTERED, WIND_SPEED
-  drapeaux de qualite : {0: np.int64(236)}
-altimetrie cmems_obs-wave_glo_phy-swh_nrt_*-l3_PT1S (10 missions) : 236 lignes sur la zone en 7 jours, colonnes de houle : value
+  drapeaux de qualite : {0: np.int64(330)}
+altimetrie cmems_obs-wave_glo_phy-swh_nrt_*-l3_PT1S (10 missions) : 330 lignes sur la zone en 7 jours, colonnes de houle : value
   -> archive : obs/houle-altimetrie/2026-12-07.csv.gz
 plateformes : get --index-parts code 0, 4 fichier(s) : index_history.txt, index_latest.txt, index_monthly.txt, index_platform.txt
   index_platform : 5170 plateforme(s) dans le produit, colonnes : platform_code, creation_date, update_date, wmo_platform_code, data_source, institution, institution_edmo_code, parameters, last_latitude_observation, last_longitude_observation, last_date_observation
-  plateformes a moins de 100 km de Malte : 51
-     5.6 km  KZAMFKY          KZAMFKY                VHM0=non  derniere obs 2026-11-10T18:00:00Z  params= DEPH TEMP
+  plateformes a moins de 100 km de Malte : 46
      6.8 km  61853            61853                  VHM0=non  derniere obs 2013-02-21T06:30:10Z  params= DEPH EWCT NSCT TEMP
      7.3 km  IDSL-Malta                              VHM0=non  derniere obs 2020-05-31T05:10:00Z  params= DEPH SLEV
      7.4 km  6204609          6204609                VHM0=non  derniere obs 2024-04-23T15:00:00Z  params= ATMS DEPH TEMP
@@ -33,7 +32,6 @@ plateformes : get --index-parts code 0, 4 fichier(s) : index_history.txt, index_
     20.7 km  6101590          6101590                VHM0=non  derniere obs 2016-10-26T12:00:00Z  params= DEPH TEMP
     25.8 km  EXO12045                                VHM0=non  derniere obs 1952-08-27T14:34:48Z  params= DEPH TEMP
     28.8 km  EXD11967                                VHM0=non  derniere obs 2003-05-11T00:42:34Z  params= DEPH TEMP
-    29.2 km  V7WS5            V7WS5                  VHM0=non  derniere obs 2026-10-31T11:00:00Z  params= DEPH TEMP
     29.3 km  EXO11051                                VHM0=non  derniere obs 1960-08-11T00:00:00Z  params= DEPH TEMP
     29.7 km  6903174          6903174                VHM0=non  derniere obs 2016-08-25T01:12:22Z  params= PRES PRES_ADJUSTED PRES_ADJUSTED_ERROR PSAL PSAL_ADJUSTED PSAL_ADJUSTED_ERROR TEMP TEMP_A
     30.6 km  GUHZ             GUHZ                   VHM0=non  derniere obs 1963-03-01T00:00:00Z  params= DEPH TEMP
@@ -41,11 +39,9 @@ plateformes : get --index-parts code 0, 4 fichier(s) : index_history.txt, index_
     36.0 km  61891            61891                  VHM0=non  derniere obs 2007-04-23T12:31:00Z  params= DEPH TEMP
     36.4 km  D5CM8            D5CM8                  VHM0=non  derniere obs 2026-05-31T08:00:00Z  params= DEPH TEMP
     38.0 km  6100891          6100891                VHM0=non  derniere obs 2007-04-23T03:17:43Z  params= DEPH TEMP
-    39.9 km  VRLZ3            VRLZ3                  VHM0=non  derniere obs 2026-10-23T12:00:00Z  params= DEPH TEMP
     47.3 km  5EHMT7Y          5EHMT7Y                VHM0=non  derniere obs 2026-10-12T12:00:00Z  params= DEPH TEMP
     50.4 km  EXD10209                                VHM0=non  derniere obs 1997-07-14T07:45:24Z  params= DEPH TEMP
     52.8 km  EXO10813                                VHM0=non  derniere obs 1955-02-14T15:00:00Z  params= DEPH TEMP
-    52.8 km  C6VV8            C6VV8                  VHM0=non  derniere obs 2026-10-03T21:00:00Z  params= DEPH TEMP
     53.1 km  9V6627           9V6627                 VHM0=non  derniere obs 2026-12-03T05:00:00Z  params= DEPH TEMP
     54.4 km  4903680          4903680                VHM0=non  derniere obs 2023-12-18T22:09:30Z  params= PRES PSAL TEMP
     56.8 km  61855C           61855C                 VHM0=non  derniere obs 2011-02-22T01:30:00Z  params= DEPH TEMP
@@ -62,7 +58,6 @@ plateformes : get --index-parts code 0, 4 fichier(s) : index_history.txt, index_
     83.7 km  EXB05058         6101589                VHM0=non  derniere obs 2016-10-08T13:59:31Z  params= DEPH TEMP
     84.5 km  4903919          4903919                VHM0=non  derniere obs 2026-02-16T08:37:30Z  params= DOX2 DOX2_ADJUSTED DOX2_ADJUSTED_ERROR PRES PSAL TEMP
     88.4 km  61792A           61792A                 VHM0=non  derniere obs 2006-01-30T19:00:00Z  params= DEPH TEMP
-    90.1 km  VRVW8            VRVW8                  VHM0=non  derniere obs 2026-10-31T12:00:00Z  params= DEPH TEMP
     92.9 km  EXEC0378                                VHM0=non  derniere obs 2009-06-11T14:28:53Z  params= AMON CPHL DEPH DOXY NTRA NTRI NTRZ OSAT PHOS PHPH PSAL SLCA TEMP TPHS
     92.9 km  EXEC0379                                VHM0=non  derniere obs 2006-11-09T12:19:20Z  params= AMON CPHL DEPH DOXY NTRA NTRI NTRZ OSAT PHOS PHPH PSAL SLCA TEMP TPHS
     92.9 km  EXEC0380                                VHM0=non  derniere obs 2005-11-29T12:27:14Z  params= AMON CPHL DEPH DOXY NTRA NTRI NTRZ OSAT PHOS PHPH PSAL SLCA TEMP TPHS
