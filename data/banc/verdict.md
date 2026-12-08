@@ -65,17 +65,17 @@ Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 | ncep_gfswave016 | J+6 | 81 | 0.59 m | -0.47 |
 
 ## Courant
-Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 6979 heures observees dont **2211** au-dessus du seuil.
+Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 6998 heures observees dont **2218** au-dessus du seuil.
 **Verdict : meteofrance_currents** (28 jours et 30 h atteints).
 
 | modele | echeance | heures | MAE | biais | nord | est | sud |
 |---|---|---|---|---|---|---|---|
-| copernicus_courant | J+1 | 2133 | 0.44 m/s | -0.44 | 0.36 | 0.59 | 0.28 |
-| copernicus_courant | J+3 | 2065 | 0.45 m/s | -0.45 | 0.37 | 0.60 | 0.28 |
-| copernicus_courant | J+6 | 1921 | 0.44 m/s | -0.44 | 0.35 | 0.60 | 0.28 |
-| meteofrance_currents | J+1 | 2133 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.27 |
-| meteofrance_currents | J+3 | 2065 | 0.41 m/s | -0.41 | 0.32 | 0.56 | 0.28 |
-| meteofrance_currents | J+6 | 1934 | 0.42 m/s | -0.42 | 0.31 | 0.57 | 0.30 |
+| copernicus_courant | J+1 | 2140 | 0.44 m/s | -0.44 | 0.36 | 0.59 | 0.28 |
+| copernicus_courant | J+3 | 2072 | 0.45 m/s | -0.45 | 0.36 | 0.60 | 0.28 |
+| copernicus_courant | J+6 | 1928 | 0.44 m/s | -0.44 | 0.35 | 0.60 | 0.28 |
+| meteofrance_currents | J+1 | 2140 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.27 |
+| meteofrance_currents | J+3 | 2072 | 0.41 m/s | -0.41 | 0.32 | 0.56 | 0.28 |
+| meteofrance_currents | J+6 | 1941 | 0.42 m/s | -0.42 | 0.31 | 0.57 | 0.30 |
 
 ## Lecture
 Le verdict designe un modele par variable pour tout l'archipel ; les colonnes nord, est, sud
