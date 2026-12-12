@@ -1,0 +1,117 @@
+{
+ "banc": {
+  "bad_since": null,
+  "checked": "2026-12-12T17:38:15+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-12T07:35:20+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-12"
+ },
+ "instantane": {
+  "bad_since": "2026-12-12T17:38:15+00:00",
+  "checked": "2026-12-12T17:38:15+00:00",
+  "fp": "11bad84c921f022b",
+  "fp_since": "2026-12-12T11:57:40+00:00",
+  "issue_number": 58,
+  "issue_open": true,
+  "problems": [
+   "age 7.8 h (periode 3 h, retard au-dela de 3.75 h, panne au-dela de 7.0 h)"
+  ],
+  "relaunches": [
+   "2026-12-11T22:21:05+00:00",
+   "2026-12-12T09:51:47+00:00",
+   "2026-12-12T17:38:15+00:00"
+  ],
+  "signalled": "age # h (periode # h, retard au-dela de # h, panne au-dela de # h)",
+  "state": "panne",
+  "ts": "2026-12-12T09:51:57+00:00"
+ },
+ "site": {
+  "bad_since": null,
+  "checked": "2026-12-12T17:38:15+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [],
+  "signalled": null,
+  "state": "ok",
+  "ts": null
+ },
+ "temoins": {
+  "bad_since": "2026-12-12T17:38:15+00:00",
+  "checked": "2026-12-12T17:38:15+00:00",
+  "fp": "0eb028907f654f85",
+  "fp_since": "2026-12-12T09:51:47+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [
+   "age 8.6 h (periode 6 h, retard au-dela de 6.75 h, panne au-dela de 13.0 h)"
+  ],
+  "relaunches": [
+   "2026-12-11T22:21:05+00:00",
+   "2026-12-12T05:55:24+00:00",
+   "2026-12-12T17:38:15+00:00"
+  ],
+  "signalled": null,
+  "state": "retard",
+  "ts": "2026-12-12T09:00:00+00:00"
+ },
+ "thermocline": {
+  "bad_since": "2026-12-12T05:55:24+00:00",
+  "checked": "2026-12-12T17:38:15+00:00",
+  "days": {
+   "g|2026-12-12": "92cc299b47e2f7bf",
+   "g|2026-12-13": "85f467eba0b7f83d",
+   "g|2026-12-14": "efa781516f575e91",
+   "g|2026-12-15": "9d95548083e54789",
+   "g|2026-12-16": "062ded0117d241dd",
+   "g|2026-12-17": "21c4d7b6b6b3fd6a",
+   "g|2026-12-18": "c3e8da24680b6ae1",
+   "m|2026-12-12": "2ead46549a74d12d",
+   "m|2026-12-13": "16728b62e3925e0e",
+   "m|2026-12-14": "3beb82daf826a18a",
+   "m|2026-12-15": "463bdfbf2de5a0b3",
+   "m|2026-12-16": "3ed9c29bfcaa5831",
+   "m|2026-12-17": "39fff7ed4c97be88",
+   "m|2026-12-18": "34e2fd27e5b1c3b2"
+  },
+  "days_prev": {
+   "g|2026-12-11": "5d3ab93a609bac81",
+   "g|2026-12-12": "92cc299b47e2f7bf",
+   "g|2026-12-13": "85f467eba0b7f83d",
+   "g|2026-12-14": "efa781516f575e91",
+   "g|2026-12-15": "9d95548083e54789",
+   "g|2026-12-16": "062ded0117d241dd",
+   "g|2026-12-17": "21c4d7b6b6b3fd6a",
+   "m|2026-12-11": "8208c47da886d8ff",
+   "m|2026-12-12": "2ead46549a74d12d",
+   "m|2026-12-13": "16728b62e3925e0e",
+   "m|2026-12-14": "3beb82daf826a18a",
+   "m|2026-12-15": "463bdfbf2de5a0b3",
+   "m|2026-12-16": "3ed9c29bfcaa5831",
+   "m|2026-12-17": "39fff7ed4c97be88"
+  },
+  "fp": "43eae4ca7ee9a000",
+  "fp_since": "2026-12-12T07:35:20+00:00",
+  "issue_number": 57,
+  "issue_open": true,
+  "problems": [
+   "donnees figees : 12 profils identiques a ceux du produit du 2026-12-11"
+  ],
+  "relaunches": [
+   "2026-12-12T05:55:24+00:00",
+   "2026-12-12T09:51:47+00:00",
+   "2026-12-12T11:57:40+00:00",
+   "2026-12-12T17:38:15+00:00"
+  ],
+  "signalled": "donnees figees : # profils identiques a ceux du produit du #-#-#",
+  "state": "panne",
+  "ts": "2026-12-12",
+  "ts_prev": "2026-12-11"
+ }
+}
