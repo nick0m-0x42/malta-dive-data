@@ -51,12 +51,12 @@ Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 
 | modele | echeance | heures | MAE | biais |
 |---|---|---|---|---|
-| copernicus_houle | J+1 | 91 | 0.30 m | -0.21 |
+| copernicus_houle | J+1 | 91 | 0.29 m | -0.21 |
 | copernicus_houle | J+3 | 91 | 0.32 m | -0.19 |
-| copernicus_houle | J+6 | 91 | 0.51 m | -0.34 |
+| copernicus_houle | J+6 | 91 | 0.51 m | -0.33 |
 | ecmwf_wam025 | J+1 | 91 | 0.24 m | -0.19 |
 | ecmwf_wam025 | J+3 | 91 | 0.25 m | -0.18 |
-| ecmwf_wam025 | J+6 | 91 | 0.48 m | -0.31 |
+| ecmwf_wam025 | J+6 | 91 | 0.47 m | -0.31 |
 | meteofrance_wave | J+1 | 91 | 0.24 m | -0.19 |
 | meteofrance_wave | J+3 | 91 | 0.27 m | -0.17 |
 | meteofrance_wave | J+6 | 91 | 0.52 m | -0.29 |
@@ -65,17 +65,17 @@ Au seuil 0.8 m (publie, ne pese pas) : meilleur ecmwf_wam025.
 | ncep_gfswave016 | J+6 | 91 | 0.60 m | -0.49 |
 
 ## Courant
-Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 7251 heures observees dont **2321** au-dessus du seuil.
+Arbitre : CALYPSO radar HF, mailles a E-Delimara 0.8 km, N-Comino 1.2 km, N-Gozo 1.2 km, N-Qawra 1.4 km, N-Valletta 0.9 km, S-Gozo 1.1 km, S-Lapsi 1.9 km, S-Zurrieq 1.2 km, 7282 heures observees dont **2336** au-dessus du seuil.
 **Verdict : meteofrance_currents** (28 jours et 30 h atteints).
 
 | modele | echeance | heures | MAE | biais | nord | est | sud |
 |---|---|---|---|---|---|---|---|
-| copernicus_courant | J+1 | 2243 | 0.44 m/s | -0.44 | 0.36 | 0.58 | 0.28 |
-| copernicus_courant | J+3 | 2175 | 0.45 m/s | -0.45 | 0.36 | 0.59 | 0.28 |
-| copernicus_courant | J+6 | 2031 | 0.44 m/s | -0.44 | 0.35 | 0.59 | 0.28 |
-| meteofrance_currents | J+1 | 2243 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.27 |
-| meteofrance_currents | J+3 | 2175 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.28 |
-| meteofrance_currents | J+6 | 2044 | 0.42 m/s | -0.42 | 0.31 | 0.57 | 0.30 |
+| copernicus_courant | J+1 | 2258 | 0.44 m/s | -0.44 | 0.36 | 0.58 | 0.28 |
+| copernicus_courant | J+3 | 2190 | 0.45 m/s | -0.45 | 0.36 | 0.59 | 0.28 |
+| copernicus_courant | J+6 | 2046 | 0.44 m/s | -0.44 | 0.35 | 0.59 | 0.28 |
+| meteofrance_currents | J+1 | 2258 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.27 |
+| meteofrance_currents | J+3 | 2190 | 0.41 m/s | -0.41 | 0.32 | 0.55 | 0.28 |
+| meteofrance_currents | J+6 | 2059 | 0.42 m/s | -0.42 | 0.31 | 0.57 | 0.30 |
 
 ## Lecture
 Le verdict designe un modele par variable pour tout l'archipel ; les colonnes nord, est, sud
