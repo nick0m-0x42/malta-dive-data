@@ -1,0 +1,95 @@
+{
+ "banc": {
+  "bad_since": null,
+  "checked": "2026-12-26T12:40:47+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-25T23:10:56+00:00",
+   "2026-12-26T05:47:44+00:00",
+   "2026-12-26T09:40:47+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-26"
+ },
+ "instantane": {
+  "bad_since": null,
+  "checked": "2026-12-26T12:40:47+00:00",
+  "fp": "aca30443c8a58dcb",
+  "fp_since": "2026-12-26T12:24:59+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-25T23:10:56+00:00",
+   "2026-12-26T05:47:44+00:00",
+   "2026-12-26T09:40:47+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-26T12:23:26+00:00"
+ },
+ "site": {
+  "bad_since": null,
+  "checked": "2026-12-26T12:40:47+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [],
+  "signalled": null,
+  "state": "ok",
+  "ts": null
+ },
+ "temoins": {
+  "bad_since": null,
+  "checked": "2026-12-26T12:40:47+00:00",
+  "fp": "1248453d530a227e",
+  "fp_since": "2026-12-26T12:33:44+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-26T02:40:53+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-26T12:00:00+00:00"
+ },
+ "thermocline": {
+  "bad_since": null,
+  "checked": "2026-12-26T12:40:47+00:00",
+  "days": {
+   "g|2026-12-26": "9c38329abdf15ef0",
+   "g|2026-12-27": "09fdeeb763f3b1c9",
+   "g|2026-12-28": "7b892fb470e1f2d1",
+   "g|2026-12-29": "9757fc372c86c7bd",
+   "g|2026-12-30": "6b5c531cb0eb28cd",
+   "g|2026-12-31": "353c85ed04c94a93",
+   "g|2027-01-01": "7e65011266ccf01a",
+   "m|2026-12-26": "e855a6b5f6b8f9ba",
+   "m|2026-12-27": "2d2a35da20d00154",
+   "m|2026-12-28": "df94e9ccb4945a5b",
+   "m|2026-12-29": "0b1965dc82f8c41b",
+   "m|2026-12-30": "024e2a5126a252e9",
+   "m|2026-12-31": "37661d4373f69442",
+   "m|2027-01-01": "8641fe274ee65f6b"
+  },
+  "days_prev": {},
+  "fp": "6315d24c4394b1cd",
+  "fp_since": "2026-12-26T10:11:09+00:00",
+  "issue_number": null,
+  "issue_open": false,
+  "problems": [],
+  "relaunches": [
+   "2026-12-25T23:10:56+00:00",
+   "2026-12-26T02:40:53+00:00",
+   "2026-12-26T09:40:47+00:00"
+  ],
+  "signalled": null,
+  "state": "ok",
+  "ts": "2026-12-26",
+  "ts_prev": null
+ }
+}
