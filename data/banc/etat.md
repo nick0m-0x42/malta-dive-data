@@ -21,7 +21,7 @@ a chaque echeance J+1, J+3, J+6. Sinon on prolonge.
 
 ## Dernier run
 ```
-OK 2026-12-26T05:45Z · 0 probleme(s) · 1 manque(s) amont · derniere etape : fin
+OK 2026-12-26T05:48Z · 0 probleme(s) · 1 manque(s) amont · derniere etape : fin
 prevision gfs_seamless                 4536/4536 valeurs non vides
 prevision ecmwf_ifs                    4536/4536 valeurs non vides
 prevision icon_eu                      3267/4536 valeurs non vides
@@ -32,14 +32,14 @@ prevision ncep_gfswave016              4536/4536 valeurs non vides
 prevision meteofrance_currents         3024/3024 valeurs non vides
 -- etape previsions terminee a 12 s
 observation LMML : HTTP 200, 96 lignes
--- etape LMML terminee a 16 s
+-- etape LMML terminee a 12 s
 jeux CALYPSO sur ERDDAP : EUHFR_NRTcurrent_HFR-CALYPSO-BARK_v3, EUHFR_NRTcurrent_HFR-CALYPSO-CENC_v3, EUHFR_NRTcurrent_HFR-CALYPSO-LAPS_v3, EUHFR_NRTcurrent_HFR-CALYPSO-LICA_v3, EUHFR_NRTcurrent_HFR-CALYPSO-MRAG_v3, EUHFR_NRTcurrent_HFR-CALYPSO-POZZ_v3, EUHFR_NRTcurrent_HFR-CALYPSO-SOPU_v3, EUHFR_NRTcurrent_HFR-CALYPSO-Total_v3
--- etape recherche CALYPSO terminee a 17 s
-observation CALYPSO courant : 13536 lignes, 47 heures, 4091 lignes renseignees
--- etape CALYPSO courant terminee a 19 s
+-- etape recherche CALYPSO terminee a 14 s
+observation CALYPSO courant : 13824 lignes, 48 heures, 4183 lignes renseignees
+-- etape CALYPSO courant terminee a 15 s
 candidats vagues CALYPSO : aucun
 MANQUE aucun jeu de vagues CALYPSO ouvert sur ERDDAP : arbitre de houle cherche chez Copernicus (banc_cmems.py)
--- etape fin terminee a 19 s
+-- etape fin terminee a 15 s
 ```
 
 ## Dernier run Copernicus
