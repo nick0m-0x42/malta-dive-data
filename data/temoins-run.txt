@@ -1,7 +1,7 @@
-OK 2026-12-28T00:00Z · 0 probleme(s)
-fenetre : 2026-12-28T00:00 -> 2027-01-04T01:00, 170 heures (dont 1 deja ecoulees)
-houle CMEMS : 90 points, 15300 valeurs
-courant CMEMS : 90 points, 15300 valeurs, 170 heures couvertes sur 170
-vent italia_meteo_arpae_icon_2i : 419 points, 62 heures couvertes, 25978 valeurs
-vent ecmwf_ifs : 34 points, 170 heures couvertes, 5780 valeurs
-ecrit temoins.json : 958053 octets
+OK 2026-12-28T05:00Z · 0 probleme(s)
+fenetre : 2026-12-28T00:00 -> 2027-01-04T06:00, 175 heures (dont 6 deja ecoulees)
+houle CMEMS : 90 points, 15750 valeurs
+courant CMEMS : 90 points, 15750 valeurs, 175 heures couvertes sur 175
+vent italia_meteo_arpae_icon_2i : 419 points, 74 heures couvertes, 31006 valeurs
+vent ecmwf_ifs : 34 points, 175 heures couvertes, 5950 valeurs
+ecrit temoins.json : 971561 octets
